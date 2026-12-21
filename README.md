@@ -48,3 +48,5 @@ Niche metrics and projections (site-level)
 - predicted_sd_d13C_future / predicted_sd_d15N_future: [?] Predicted SD of δ13C / δ15N under future climate
 
 Missing values are left blank.
+
+Code in this repository was written by the authors. Claude (Anthropic) was used to tidy the scripts for public release (formatting, comments, organization); the analysis logic was not changed, and the authors verified that the code reproduces the published results.
